@@ -1,0 +1,15 @@
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
+.cache/
+scratch/
+
+# Build çıktısı: node tools/build-web.mjs üretir (ankara-graph.bin.gz hariç)
+web/*
+!web/ankara-graph.bin.gz
+docs/
+brand/
+*.pem
+*.key
